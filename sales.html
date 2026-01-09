@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>المبيعات</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>المبيعات</h1>
+        <nav><a href="dashboard.html">العودة</a></nav>
+        <select id="productSelect"></select>
+        <input type="number" id="saleQuantity" placeholder="الكمية" min="1">
+        <button onclick="makeSale()">بيع</button>
+        <p id="saleMessage"></p>
+        <h2>المبيعات السابقة</h2>
+        <ul id="salesList"></ul>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
